@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&family=Hind:wght@300;400;500;600;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Play:wght@400;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'poppins';
+}
+
+input:-webkit-autofill,
+textarea:-webkit-autofill {
+  background-color: transparent !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill:focus {
+  background-color: transparent !important;
+}
+
+.swal2-popup.custom-swal-toast {
+  width: 290px !important;
+  height: 70px !important;
+  padding: 1rem !important;
+  margin-right: 20px !important;
+  margin-bottom: 20px !important;
+  padding-left: 30px !important;
+  border-radius: 0.50rem !important;
+  font-size: 0.95rem !important;
+  display: flex !important;
+  /* flex-direction: column !important; */
+  align-items: center !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
